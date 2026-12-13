@@ -1,0 +1,13 @@
+{
+  "total_traces": 160,
+  "math_traces": 80,
+  "code_traces": 80,
+  "exact_classification_accuracy": 1.0,
+  "rfar_expected_count": 40,
+  "rfar_detected_count": 40,
+  "rfar_share_of_benchmark": 0.25,
+  "rfar_detection_rate": 1.0,
+  "flaw_precision": 1.0,
+  "flaw_recall": 1.0,
+  "flaw_f1": 1.0
+}
